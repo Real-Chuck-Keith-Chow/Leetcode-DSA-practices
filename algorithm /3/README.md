@@ -1,0 +1,1 @@
+An arcade hall keeps a live high-score board across all its games. Each submission is tagged with a unique ticket and can later be revoked (e.g., when a run is flagged invalid), which removes it from the board. Operators can query the current top score for any game, or std::nullopt if that game has no live submissions.
