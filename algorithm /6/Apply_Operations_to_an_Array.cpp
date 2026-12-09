@@ -11,7 +11,8 @@ public:
         int write = 0;
         for (int i = 0; i < n; i++) {
             if (nums[i] != 0) {
-                nums[write++] = nums[i];
+                nums[write] = nums[i];
+                write = write + 1;
             }
         }
         while (write < n) {
